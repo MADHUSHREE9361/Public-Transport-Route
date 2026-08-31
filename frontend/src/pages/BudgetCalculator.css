@@ -1,0 +1,125 @@
+.budget-page{
+
+    margin-left:280px;
+
+    padding:30px;
+
+    background:#F8FAFC;
+
+    min-height:100vh;
+
+}
+
+.budget-page h1{
+
+    margin-bottom:30px;
+
+}
+
+.budget-form{
+
+    display:grid;
+
+    grid-template-columns:repeat(2,1fr);
+
+    gap:20px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.budget-form input{
+
+    padding:14px;
+
+    border:1px solid #ddd;
+
+    border-radius:8px;
+
+    font-size:16px;
+
+}
+
+.budget-form button{
+
+    grid-column:span 2;
+
+    padding:15px;
+
+    background:#2563EB;
+
+    color:white;
+
+    border:none;
+
+    border-radius:8px;
+
+    cursor:pointer;
+
+    font-size:16px;
+
+}
+
+.budget-form button:hover{
+
+    background:#1D4ED8;
+
+}
+
+.budget-card{
+
+    margin-top:30px;
+
+    width:450px;
+
+    background:white;
+
+    padding:25px;
+
+    border-radius:15px;
+
+    box-shadow:0 5px 20px rgba(0,0,0,.1);
+
+}
+
+.budget-card p{
+
+    margin:15px 0;
+
+    font-size:17px;
+
+}
+
+.budget-card h3{
+
+    color:#10B981;
+
+}
+
+@media(max-width:768px){
+
+.budget-page{
+
+margin-left:0;
+
+}
+
+.budget-form{
+
+grid-template-columns:1fr;
+
+}
+
+.budget-form button{
+
+grid-column:span 1;
+
+}
+
+}

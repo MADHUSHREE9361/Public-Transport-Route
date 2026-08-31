@@ -1,0 +1,68 @@
+.routes-container{
+
+    width:90%;
+    margin:auto;
+    margin-top:40px;
+    text-align:center;
+
+}
+
+.routes-container h1{
+
+    color:#1565c0;
+
+}
+
+select{
+
+    width:250px;
+    padding:10px;
+    margin:10px;
+
+}
+
+button{
+
+    background:#1565c0;
+    color:white;
+    border:none;
+    padding:10px 20px;
+    border-radius:5px;
+    cursor:pointer;
+
+}
+
+button:hover{
+
+    background:#0d47a1;
+
+}
+
+table{
+
+    width:100%;
+    margin-top:40px;
+    border-collapse:collapse;
+
+}
+
+table th{
+
+    background:#1565c0;
+    color:white;
+    padding:15px;
+
+}
+
+table td{
+
+    border:1px solid lightgray;
+    padding:15px;
+
+}
+
+tr:nth-child(even){
+
+    background:#f2f2f2;
+
+}

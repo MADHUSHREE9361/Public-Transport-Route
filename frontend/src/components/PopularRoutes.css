@@ -1,0 +1,91 @@
+.popular-section{
+
+    width:90%;
+
+    margin:50px auto;
+
+}
+
+.popular-section h2{
+
+    text-align:center;
+
+    color:#1565C0;
+
+    margin-bottom:30px;
+
+}
+
+.route-container{
+
+    display:flex;
+
+    justify-content:center;
+
+    gap:25px;
+
+    flex-wrap:wrap;
+
+}
+
+.route-card{
+
+    width:280px;
+
+    background:white;
+
+    border-radius:12px;
+
+    padding:20px;
+
+    box-shadow:0px 5px 20px rgba(0,0,0,.12);
+
+    transition:.3s;
+
+}
+
+.route-card:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.route-card h3{
+
+    color:#1565C0;
+
+    margin-bottom:15px;
+
+}
+
+.route-card p{
+
+    margin:10px 0;
+
+}
+
+.route-card button{
+
+    width:100%;
+
+    margin-top:15px;
+
+    padding:12px;
+
+    background:#1565C0;
+
+    color:white;
+
+    border:none;
+
+    border-radius:6px;
+
+    cursor:pointer;
+
+}
+
+.route-card button:hover{
+
+    background:#0D47A1;
+
+}

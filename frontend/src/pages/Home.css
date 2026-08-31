@@ -1,0 +1,79 @@
+.hero{
+    background:#1565c0;
+    color:white;
+    text-align:center;
+    padding:60px;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero p{
+    font-size:20px;
+    margin-top:20px;
+}
+
+.hero button{
+    margin-top:25px;
+    padding:12px 30px;
+    border:none;
+    background:#4CAF50;
+    color:white;
+    font-size:18px;
+    border-radius:6px;
+    cursor:pointer;
+}
+
+.hero button:hover{
+    background:#388E3C;
+}
+
+.search-section{
+
+    width:70%;
+    margin:40px auto;
+    text-align:center;
+}
+
+.search-section input{
+
+    width:300px;
+    padding:12px;
+    margin:10px;
+    border-radius:5px;
+    border:1px solid gray;
+}
+
+.search-section button{
+
+    padding:12px 25px;
+    background:#1565c0;
+    color:white;
+    border:none;
+    border-radius:5px;
+}
+
+.cards{
+
+    display:flex;
+    justify-content:center;
+    gap:30px;
+    margin:50px;
+    flex-wrap:wrap;
+}
+
+.card{
+
+    width:300px;
+    background:white;
+    padding:20px;
+    border-radius:10px;
+    box-shadow:0px 0px 10px gray;
+    text-align:center;
+}
+
+.card h3{
+
+    color:#1565c0;
+}

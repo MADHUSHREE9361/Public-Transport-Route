@@ -1,0 +1,65 @@
+.topbar{
+
+    margin-left:260px;
+
+    height:80px;
+
+    background:white;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    padding:20px 40px;
+
+    box-shadow:0px 2px 10px rgba(0,0,0,.1);
+
+}
+
+.topbar h2{
+
+    color:#1E293B;
+
+}
+
+.topbar p{
+
+    color:gray;
+
+}
+
+.profile{
+
+    display:flex;
+
+    align-items:center;
+
+    gap:15px;
+
+}
+
+.profile img{
+
+    width:50px;
+
+    height:50px;
+
+    border-radius:50%;
+
+}
+
+.profile h4{
+
+    margin:0;
+
+}
+
+.profile p{
+
+    margin:0;
+
+    font-size:14px;
+
+}
